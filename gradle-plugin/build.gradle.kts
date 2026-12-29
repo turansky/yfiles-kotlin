@@ -4,7 +4,7 @@ plugins {
     id("com.gradle.plugin-publish") version "2.1.1"
     id("io.github.turansky.kfc.plugin-publish") version "18.4.0"
 
-    kotlin("jvm") version "2.3.20"
+    kotlin("jvm") version "2.5.0"
 }
 
 dependencies {
