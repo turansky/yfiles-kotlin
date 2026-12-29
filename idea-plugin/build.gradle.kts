@@ -3,7 +3,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
 plugins {
     kotlin("jvm") version "2.5.0"
     id("org.jetbrains.intellij") version "1.17.3"
-    id("io.github.turansky.kfc.version") version "18.4.0"
+    id("io.github.turansky.kfc.version") version "19.26.0"
 }
 
 repositories {
