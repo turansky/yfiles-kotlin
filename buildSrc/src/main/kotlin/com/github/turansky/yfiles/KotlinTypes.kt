@@ -28,7 +28,7 @@ internal fun getKotlinType(type: String): String? =
     STANDARD_TYPE_MAP[type]
 
 private val STANDARD_TYPE_MAP = mapOf(
-    JS_VOID to "js.core.Void",
+    JS_VOID to "js.void.Void",
     " unknown" to "*",
 
     JS_ANY to ANY,
@@ -70,7 +70,7 @@ private val STANDARD_TYPE_MAP = mapOf(
 
     "Promise" to PROMISE,
     "PromiseResult" to PROMISE_RESULT,
-    JS_CLASS to "kotlin.js.JsClass"
+    JS_CLASS to "kotlin.js.JsClass",
 )
 
 val STANDARD_IMPORTED_TYPES = STANDARD_TYPE_MAP

@@ -7,7 +7,7 @@ repositories {
 }
 
 tasks.compileKotlin {
-    kotlinOptions.allWarningsAsErrors = true
+    compilerOptions.allWarningsAsErrors = true
 }
 
 dependencies {

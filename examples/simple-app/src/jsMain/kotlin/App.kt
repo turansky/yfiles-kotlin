@@ -1,3 +1,5 @@
+import web.cssom.Color
+import web.cssom.pct
 import web.html.HTMLDivElement
 import yfiles.graph.DefaultGraph
 import yfiles.graph.invoke
@@ -11,9 +13,9 @@ fun create(): HTMLDivElement =
         inputMode = GraphViewerInputMode()
 
         div.style.apply {
-            width = "100%"
-            height = "100%"
-            backgroundColor = "#CCCCCC"
+            width = 100.pct
+            height = 100.pct
+            backgroundColor = Color("#CCCCCC")
         }
 
         val layout = HierarchicLayout {
